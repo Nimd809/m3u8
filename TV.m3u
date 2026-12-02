@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml.gz,https://raw.githubusercontent.com/Samhouston010/sepehr-irib-epg/main/sepehr.xml.gz,https://raw.githubusercontent.com/SandObserver/iranintl-xmltv/main/output/iranintl.xml"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml.gz,https://raw.githubusercontent.com/SandObserver/iranintl-xmltv/main/output/iranintl.xml"
 #EXTINF:-1 tvg-id="iranintl.iitv",Iran International
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
 #EXTINF:-1,Voa Farsi
