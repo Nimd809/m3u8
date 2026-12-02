@@ -32,9 +32,9 @@ https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1,AFN Music
 https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1,T2 International
-https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2International/index-0.m3u8
+https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/T2International/index-0.m3u8
 #EXTINF:-1,T2 America
-https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2America/index-0.m3u8
+https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/T2America/index-0.m3u8
 #EXTINF:-1,T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1,RJ TV
@@ -127,8 +127,6 @@ https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/EkranMov
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1,Ravi TV
 https://hls.ravitv.com/hls/stream.m3u8
-#EXTINF:-1,Tapesh Movies
-https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2Movies/index-0.m3u8
 #EXTINF:-1,Tapesh Iran
 https://iptv.tapesh.tv/tapeshiran/playlist_low/index.m3u8
 #EXTINF:-1,Zed TV
@@ -137,10 +135,6 @@ https://zedhls.wns.live/hls/stream.m3u8
 https://live.livestreamtv.ca/romanticotvshow/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Didaniha
 https://932y493eljv8-hls-live.5centscdn.com/did/a5a78758611d40a8beef13f803dd816b.sdp/playlist.m3u8
-#EXTINF:-1,Home +
-https://homeplushls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Icc +
-https://icchls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Shabakeh 7
@@ -173,8 +167,6 @@ https://ronhls.wns.live/hls/stream.m3u8
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Kanal-e Jadid
 https://kjhls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Farsi TV
-https://panel.farsitv.us:19360/farsitvlive/720p.m3u8
 #EXTINF:-1 tvg-id="ClassicTV.ir@SD",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MetaFilmTV.ir@SD",Meta Film
