@@ -53,7 +53,7 @@ https://raphls.persiana.live/hls/stream.m3u8
 https://podhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="setmix",Persiana SetMix
 https://setmixhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 Persiana 4Kurd
+#EXTINF:-1,Persiana 4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="nostalgia",Persiana Nostalgia
 https://noshls.persiana.live/hls/stream.m3u8
