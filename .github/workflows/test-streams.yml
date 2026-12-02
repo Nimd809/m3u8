@@ -1,0 +1,52 @@
+name: Test all IPTV streams
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "TV.m3u"
+      - "scripts/test_streams.py"
+      - ".github/workflows/test-streams.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stream-health-check
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout playlist
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install requests
+      - name: Test every stream
+        run: python scripts/test_streams.py
+      - name: Publish latest report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/stream-status.md reports/stream-status.csv reports/stream-status.json
+          if git diff --cached --quiet; then
+            echo "Report is unchanged"
+          else
+            git commit -m "Update IPTV stream health report"
+            git push origin HEAD:main
+          fi
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-stream-health-report
+          path: reports/stream-status.*
+          retention-days: 30
