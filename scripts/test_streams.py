@@ -69,6 +69,10 @@ def check(entry):
             body = next(response.iter_content(chunk_size=MAX_BYTES), b"")[:MAX_BYTES]
             result["elapsed_seconds"] = round(time.monotonic() - started, 2)
 
+            if response.status_code == 403:
+                result["status"] = "BLOCKED"
+                result["details"] = "HTTP 403؛ سرور درخواست تست را مسدود کرد"
+                return result
             if response.status_code < 200 or response.status_code >= 300:
                 result["status"] = "FAILED"
                 result["details"] = f"HTTP {response.status_code}"
@@ -133,6 +137,7 @@ def main():
         "working": sum(x["status"] == "WORKING" for x in results),
         "failed": sum(x["status"] == "FAILED" for x in results),
         "unknown": sum(x["status"] == "UNKNOWN" for x in results),
+        "blocked": sum(x["status"] == "BLOCKED" for x in results),
         "results": results,
     }
     (OUT / "stream-status.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -142,7 +147,7 @@ def main():
         writer.writeheader()
         writer.writerows(results)
 
-    labels = {"WORKING": "سالم", "FAILED": "خراب", "UNKNOWN": "نامشخص"}
+    labels = {"WORKING": "سالم", "FAILED": "خراب", "UNKNOWN": "نامشخص", "BLOCKED": "مسدود"}
     lines = [
         "# گزارش سلامت استریم‌ها",
         "",
@@ -151,6 +156,7 @@ def main():
         f"- سالم: **{summary['working']}**",
         f"- خراب: **{summary['failed']}**",
         f"- نامشخص: **{summary['unknown']}**",
+        f"- مسدود/محدودشده: **{summary['blocked']}**",
         "",
         "| وضعیت | شبکه | HTTP | زمان (ثانیه) | توضیحات |",
         "|---|---|---:|---:|---|",
@@ -162,7 +168,7 @@ def main():
             f"| {item['details'].replace('|', '/')} |"
         )
     (OUT / "stream-status.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"\nTOTAL={summary['total']} WORKING={summary['working']} FAILED={summary['failed']} UNKNOWN={summary['unknown']}")
+    print(f"\nTOTAL={summary['total']} WORKING={summary['working']} FAILED={summary['failed']} BLOCKED={summary['blocked']} UNKNOWN={summary['unknown']}")
 
 if __name__ == "__main__":
     main()
