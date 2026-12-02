@@ -29,7 +29,7 @@ https://live.cdn.asset.aparat.com/74df0865577334ffd3f6577bec0b9222/eventhls/Apar
 https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1,Avang
 https://hls.avang.live/hls/stream.m3u8
-#EXTINF:-1,Afn Music
+#EXTINF:-1,AFN Music
 https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1,T2 International
 https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2International/index-0.m3u8
@@ -39,11 +39,11 @@ https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2Americ
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1,RJ TV
 https://radio2.sr-api.ir/hls/stream.m3u8
-#EXTINF:-1,Pmc
+#EXTINF:-1,PMC
 https://pmchls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Pmc Royal
+#EXTINF:-1,PMC Royal
 https://pmcrohls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Pmc Select
+#EXTINF:-1,PMC Select
 https://s5.radio.co/sf0a1af54c/listen
 #EXTINF:-1 tvg-id="music",Persiana Music
 https://musichls.persiana.live/hls/stream.m3u8
@@ -51,9 +51,9 @@ https://musichls.persiana.live/hls/stream.m3u8
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Podcast",Persiana Podcast
 https://podhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="setmix",Persiana Setmix
+#EXTINF:-1 tvg-id="setmix",Persiana SetMix
 https://setmixhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 Persiana 4kurd
+#EXTINF:-1 Persiana 4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="nostalgia",Persiana Nostalgia
 https://noshls.persiana.live/hls/stream.m3u8
@@ -157,7 +157,7 @@ https://nethls.wns.live/hls/stream.m3u8
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Arax TV
 https://araxhls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Mtc
+#EXTINF:-1,MTC
 https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Tapesh
 https://hls.tapeshtv.live/hls/stream.m3u8
@@ -165,13 +165,13 @@ https://hls.tapeshtv.live/hls/stream.m3u8
 https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1,Oxir TV
 https://hls.oxir.live/hls/stream.m3u8
-#EXTINF:-1,Gold star TV
+#EXTINF:-1,Gold Star TV
 https://moviethls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Ronix TV
 https://ronhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Cinex
 https://gcinemahls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Kanal e jadid
+#EXTINF:-1,Kanal-e Jadid
 https://kjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Farsi TV
 https://panel.farsitv.us:19360/farsitvlive/720p.m3u8
