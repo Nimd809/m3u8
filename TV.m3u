@@ -1,4 +1,5 @@
-#EXTINF:-1,Iran International
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml.gz,https://raw.githubusercontent.com/Samhouston010/sepehr-irib-epg/main/sepehr.xml.gz,https://raw.githubusercontent.com/SandObserver/iranintl-xmltv/main/output/iranintl.xml"
+#EXTINF:-1 tvg-id="iranintl.iitv",Iran International
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
 #EXTINF:-1,Voa Farsi
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
@@ -44,56 +45,78 @@ https://pmchls.wns.live/hls/stream.m3u8
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Pmc Select
 https://s5.radio.co/sf0a1af54c/listen
-#EXTINF:-1,Persiana Music
+#EXTINF:-1 tvg-id="music",Persiana Music
 https://musichls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,Persiana Rap
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,Persiana Podcast
 https://podhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Setmix
+#EXTINF:-1 tvg-id="setmix",Persiana Setmix
 https://setmixhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana 4kurd
+#EXTINF:-1 tvg-id="kurd4",Persiana 4kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Nostalgia
+#EXTINF:-1 tvg-id="nostalgia",Persiana Nostalgia
 https://noshls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Folk
+#EXTINF:-1 tvg-id="folk",Persiana Folk
 https://sonhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Medical
+#EXTINF:-1 tvg-id="medical",Persiana Medical
 https://phd2hls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana +
+#EXTINF:-1 tvg-id="plus",Persiana +
 https://euhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Cinema
+#EXTINF:-1 tvg-id="cinema",Persiana Cinema
 https://cinehls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Family
+#EXTINF:-1 tvg-id="family",Persiana Family
 https://familyhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Iranian
+#EXTINF:-1 tvg-id="iranian",Persiana Iranian
 https://irhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Series
+#EXTINF:-1 tvg-id="series",Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Comedy
+#EXTINF:-1 tvg-id="comedy",Persiana Comedy
 https://comedyhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Junior
+#EXTINF:-1 tvg-id="junior",Persiana Junior
 https://junhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,Persiana Teen
 https://hls.tmtv.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Korea
+#EXTINF:-1 tvg-id="korea",Persiana Korea
 https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,Persiana China
 https://chinahls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Turkey
+#EXTINF:-1 tvg-id="turkey",Persiana Turkey
 https://turkhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Reality
+#EXTINF:-1 tvg-id="reality",Persiana Reality
 https://realhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Global
+#EXTINF:-1 tvg-id="travel",Persiana Global
 https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1,Persiana Voyage
 https://voyhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Docs
+#EXTINF:-1 tvg-id="docs",Persiana Docs
 https://scihls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Fight
+#EXTINF:-1 tvg-id="fight",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
+#EXTINF:-1,Gem Film
+https://ib.abntv.live/hls/gemfilm.m3u8
+#EXTINF:-1,Gem Comedy
+https://ib.abntv.live/hls/gemcom.m3u8
+#EXTINF:-1,Gem Pixel
+https://ib.abntv.live/hls/gempixel.m3u8
+#EXTINF:-1,Gem Clasic
+https://ib.abntv.live/hls/gemclassic.m3u8
+#EXTINF:-1,Gem Bollywood
+https://ib.abntv.live/hls/gembolly.m3u8
+#EXTINF:-1,Gem Inertament
+https://ib.abntv.live/hls/gement.m3u8
+#EXTINF:-1,Gem Junior
+https://ib.abntv.live/hls/gemjun.m3u8
+#EXTINF:-1,Gem Kids
+https://ib.abntv.live/hls/gemkids.m3u8
+#EXTINF:-1,Gem Fit
+https://ib.abntv.live/hls/gemfit.m3u8
+#EXTINF:-1,Gem Nature
+https://ib.abntv.live/hls/gemnat.m3u8
+#EXTINF:-Gem Life
+https://ib.abntv.live/hls/gemlife.m3u8
 #EXTINF:-1,Ekran Movies
-https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/EkranMovies/index-0.m3u8
+https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/EkranMovies/index-0.m3u8
 #EXTINF:-1,Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1,Ravi TV
@@ -120,11 +143,11 @@ https://sh7hls.wns.live/hls/stream.m3u8
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1,SL 2
 https://sltwohls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Afra Film
+#EXTINF:-1 tvg-id="AfraFilm.ir@SD",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Net TV
 https://nethls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Cafe Film
+#EXTINF:-1 tvg-id="CafeFilm.ir@SD",Cafe Film
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Arax TV
 https://araxhls.wns.live/hls/stream.m3u8
@@ -146,9 +169,9 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 https://kjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Farsi TV
 https://panel.farsitv.us:19360/farsitvlive/720p.m3u8
-#EXTINF:-1,Classic TV
+#EXTINF:-1 tvg-id="ClassicTV.ir@SD",Classic TV
 https://clshls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Meta Film
+#EXTINF:-1 tvg-id="MetaFilmTV.ir@SD",Meta Film
 https://metafilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Datis TV
 https://dathls.wns.live/hls/stream.m3u8
@@ -156,4 +179,3 @@ https://dathls.wns.live/hls/stream.m3u8
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1,Royal TV
 https://arvhls.wns.live/hls/stream.m3u8
-
