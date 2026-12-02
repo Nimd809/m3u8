@@ -23,8 +23,6 @@ https://hls.mbcpersia.live/hls/stream.m3u8
 https://ifilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Iran Comedy
 https://irnamahls.wns.live/hls/stream.m3u8
-#EXTINF:-1,Aparat Music
-https://live.cdn.asset.aparat.com/74df0865577334ffd3f6577bec0b9222/eventhls/AparatMusic_ueis1zz_720p/index.m3u8
 #EXTINF:-1,Navahang
 https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1,Avang
@@ -115,8 +113,6 @@ https://ib.abntv.live/hls/gemfit.m3u8
 https://ib.abntv.live/hls/gemfood.m3u8
 #EXTINF:-1,Gem Food 2
 https://ib.abntv.live/hls/gemf2.m3u8
-#EXTINF:-1,Gem Sport 2
-https://mxstr.abntv.live/hls/hhraxV8Rtq9YXIbd.m3u8
 #EXTINF:-1,Gem Nature
 https://ib.abntv.live/hls/gemnat.m3u8
 #EXTINF:-1,Gem Life
