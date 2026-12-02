@@ -31,7 +31,7 @@ https://hls.navahang.live/hls/stream.m3u8
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1,Afn Music
 https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
-#EXTINF:-1,T2 Intertational
+#EXTINF:-1,T2 International
 https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2International/index-0.m3u8
 #EXTINF:-1,T2 America
 https://spf-onetv-9i4j.cfdidit.workers.dev/?url=https://ca-rt.onetv.app/T2America/index-0.m3u8
@@ -99,11 +99,11 @@ https://ib.abntv.live/hls/gemfilm.m3u8
 https://ib.abntv.live/hls/gemcom.m3u8
 #EXTINF:-1,Gem Pixel
 https://ib.abntv.live/hls/gempixel.m3u8
-#EXTINF:-1,Gem Clasic
+#EXTINF:-1,Gem Classic
 https://ib.abntv.live/hls/gemclassic.m3u8
 #EXTINF:-1,Gem Bollywood
 https://ib.abntv.live/hls/gembolly.m3u8
-#EXTINF:-1,Gem Inertament
+#EXTINF:-1,Gem Entertainment
 https://ib.abntv.live/hls/gement.m3u8
 #EXTINF:-1,Gem Junior
 https://ib.abntv.live/hls/gemjun.m3u8
@@ -119,7 +119,7 @@ https://ib.abntv.live/hls/gemf2.m3u8
 https://mxstr.abntv.live/hls/hhraxV8Rtq9YXIbd.m3u8
 #EXTINF:-1,Gem Nature
 https://ib.abntv.live/hls/gemnat.m3u8
-#EXTINF:-Gem Life
+#EXTINF:-1,Gem Life
 https://ib.abntv.live/hls/gemlife.m3u8
 #EXTINF:-1,Ekran Movies
 https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/EkranMovies/index-0.m3u8
@@ -161,7 +161,7 @@ https://araxhls.wns.live/hls/stream.m3u8
 https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Tapesh
 https://hls.tapeshtv.live/hls/stream.m3u8
-#EXTINF:-1,Youre Time
+#EXTINF:-1,Your Time
 https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1,Oxir TV
 https://hls.oxir.live/hls/stream.m3u8
