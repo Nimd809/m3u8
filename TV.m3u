@@ -111,6 +111,12 @@ https://ib.abntv.live/hls/gemjun.m3u8
 https://ib.abntv.live/hls/gemkids.m3u8
 #EXTINF:-1,Gem Fit
 https://ib.abntv.live/hls/gemfit.m3u8
+#EXTINF:-1,Gem Food
+https://ib.abntv.live/hls/gemfood.m3u8
+#EXTINF:-1,Gem Food 2
+https://ib.abntv.live/hls/gemf2.m3u8
+#EXTINF:-1,Gem Sport 2
+https://mxstr.abntv.live/hls/hhraxV8Rtq9YXIbd.m3u8
 #EXTINF:-1,Gem Nature
 https://ib.abntv.live/hls/gemnat.m3u8
 #EXTINF:-Gem Life
