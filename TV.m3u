@@ -47,7 +47,7 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://s5.radio.co/sf0a1af54c/listen
 #EXTINF:-1 tvg-id="music",Persiana Music
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Rap",Persiana Rap
+#EXTINF:-1 tvg-id="Rap",Persiana Beats
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Podcast",Persiana Podcast
 https://podhls.persiana.live/hls/stream.m3u8
