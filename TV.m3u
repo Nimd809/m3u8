@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/all.xml.gz
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Nimd809/Persiana_epg/main/epg.xml"
 #EXTINF:-1 tvg-id="iranintl.iitv",Iran International
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
 #EXTINF:-1,Voa Farsi
@@ -47,13 +47,13 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://s5.radio.co/sf0a1af54c/listen
 #EXTINF:-1 tvg-id="music",Persiana Music
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Rap
+#EXTINF:-1 tvg-id="Rap",Persiana Rap
 https://raphls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Podcast
+#EXTINF:-1 tvg-id="Podcast",Persiana Podcast
 https://podhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="setmix",Persiana Setmix
 https://setmixhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="kurd4",Persiana 4kurd
+#EXTINF:-1 Persiana 4kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="nostalgia",Persiana Nostalgia
 https://noshls.persiana.live/hls/stream.m3u8
@@ -79,7 +79,7 @@ https://junhls.persiana.live/hls/stream.m3u8
 https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="korea",Persiana Korea
 https://korhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana China
+#EXTINF:-1 tvg-id="China",Persiana China
 https://chinahls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="turkey",Persiana Turkey
 https://turkhls.persiana.live/hls/stream.m3u8
@@ -87,7 +87,7 @@ https://turkhls.persiana.live/hls/stream.m3u8
 https://realhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="travel",Persiana Global
 https://ptravelhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,Persiana Voyage
+#EXTINF:-1 tvg-id="Voyage",Persiana Voyage
 https://voyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="docs",Persiana Docs
 https://scihls.persiana.live/hls/stream.m3u8
