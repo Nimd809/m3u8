@@ -106,3 +106,5 @@ xb=minidom.parseString(ET.tostring(tv,encoding='utf-8')).toprettyxml(indent='  '
 open('epg.xml','wb').write(xb)
 with open('epg.xml','rb') as fi, gzip.open('epg.xml.gz','wb') as fo: fo.writelines(fi)
 print('  EPG '+str(tot)); print('DONE!')
+
+# Trigger initial EPG build and validate channel ID mapping.
