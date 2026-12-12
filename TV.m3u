@@ -8,7 +8,7 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persia
 #EXTINF:-1,4U
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1,4U Family
-https://familyhls.4utv.live/hls/stream.m3u8
+https://cp12.adabmedia.com/hls/4utv/stream.m3u8
 #EXTINF:-1,FX 1
 https://fxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1,FX 2
@@ -36,7 +36,7 @@ https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/T2Americ
 #EXTINF:-1,T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1,RJ TV
-https://radio2.sr-api.ir/hls/stream.m3u8
+https://cp12.adabmedia.com/hls/rjavan/stream.m3u8
 #EXTINF:-1,PMC
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1,PMC Royal
@@ -91,6 +91,24 @@ https://voyhls.persiana.live/hls/stream.m3u8
 https://scihls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="fight",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="travel",Persiana Sport 1
+https://live.persianasports.net/hls/psports1.m3u8
+#EXTINF:-1 tvg-id="Voyage",Persiana Sport 2
+https://live.persianasports.net/hls/psports2.m3u8
+#EXTINF:-1 tvg-id="docs",Persiana Sport 3
+https://live.persianasports.net/hls/psports3.m3u8
+#EXTINF:-1 tvg-id="fight",Persiana Sport 4
+https://live.persianasports.net/hls/psports4.m3u8
+#EXTINF:-1,Gem TV
+https://cp12.adabmedia.com/hls/live4/stream.m3u8
+#EXTINF:-1,Gem Series
+https://cp12.adabmedia.com/hls/live1/stream.m3u8
+#EXTINF:-1,Gem Drama
+https://cp12.adabmedia.com/hls/drama/stream.m3u8
+#EXTINF:-1,Gem River
+https://cp12.adabmedia.com/hls/RIV/stream.m3u8
+#EXTINF:-1,Gem Rubix
+https://cp12.adabmedia.com/hls/RUB/stream.m3u8
 #EXTINF:-1,Gem Film
 https://ib.abntv.live/hls/gemfilm.m3u8
 #EXTINF:-1,Gem Comedy
@@ -122,7 +140,7 @@ https://spf-onetv-9i4j.cfberry.workers.dev/?url=https://ca-rt.onetv.app/EkranMov
 #EXTINF:-1,Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1,Ravi TV
-https://hls.ravitv.com/hls/stream.m3u8
+https://cp12.adabmedia.com/hls/ravitv/stream.m3u8
 #EXTINF:-1,Tapesh Iran
 https://iptv.tapesh.tv/tapeshiran/playlist_low/index.m3u8
 #EXTINF:-1,Zed TV
