@@ -4489,9 +4489,9 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214003000 +0000" stop="20261214023000 +0000" channel="fight">
-    <title lang="fa">بوکس بدون دستکش BKFC</title>
-    <title lang="en">بوکس بدون دستکش BKFC</title>
+  <programme start="20261214163000 +0000" stop="20261214201700 +0000" channel="fight">
+    <title lang="fa">PGF گرپلینگ</title>
+    <title lang="en">PGF گرپلینگ</title>
     <desc lang="fa">[زبان اصلی]</desc>
     <rating>
       <value>1.0</value>
@@ -4867,41 +4867,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214010000 +0000" stop="20261214013300 +0000" channel="korea">
-    <title lang="fa">مروارید سرخ</title>
-    <title lang="en">Pearl in Red</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
-    <sub-title lang="fa">حقایق غیرمنتظره</sub-title>
-    <episode-num system="onscreen">S01E70</episode-num>
-    <episode-num system="xmltv_ns">0.69.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Kim Seo-jung</director>
-      <actor>Park Jin-hee</actor>
-      <actor>Nam Sang-ji</actor>
-      <actor>Choi Jae-sung</actor>
-      <actor>Kim Hee-jung</actor>
-      <actor>Kim Kyung-bo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
-  </programme>
-  <programme start="20261214043000 +0000" stop="20261214053700 +0000" channel="korea">
+  <programme start="20261214203000 +0000" stop="20261214213700 +0000" channel="korea">
     <title lang="fa">میز نهایی</title>
     <title lang="en">Final Table</title>
     <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
-    <sub-title lang="fa">قسمت ۲</sub-title>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <sub-title lang="fa">قسمت ۳</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -4922,15 +4896,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214060000 +0000" stop="20261214070700 +0000" channel="korea">
+  <programme start="20261214220000 +0000" stop="20261214231200 +0000" channel="korea">
     <title lang="fa">۱۰۰ روز فریب</title>
     <title lang="en">100 Days of Deception</title>
     <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
-    <sub-title lang="fa">قسمت ۴</sub-title>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -4948,62 +4922,33 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">جنایی</category>
     <category lang="fa">ماجراجویی</category>
     <star-rating system="IMDB">
-      <value>8.7/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214073000 +0000" stop="20261214083200 +0000" channel="korea">
-    <title lang="fa">منو به وجد بیار </title>
-    <title lang="en">Love in Disguise</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/32g5MD6eHPAZ5NAgkNAURb4eupm.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] یی‌جون، وارث گروه تائه‌کانگ، مظنون اصلی یک قتل تکان‌دهنده است. جائه‌هی برای کشف حقیقت با هویتی پنهان به او نزدیک می‌شود، اما هرچه به رازها نزدیک‌تر می‌شوند، عشقشان هم عمیق‌تر می‌شود؛ آیا می‌توانند با این همه دروغ و خطر، به هم برسند؟</desc>
-    <sub-title lang="fa">قسمت ۱۲</sub-title>
-    <episode-num system="onscreen">S01E12</episode-num>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
+  <programme start="20261214233000 +0000" stop="20261215001800 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت اول</sub-title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
     <rating>
       <value>+17</value>
     </rating>
     <credits>
-      <director>Moon Soo-jeong</director>
-      <actor>Yim Si-wan</actor>
-      <actor>Seorina</actor>
-      <actor>Kim Jung-hyun</actor>
-      <actor>Yeon Woo</actor>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
     </credits>
     <date>2026</date>
     <country lang="fa">کره جنوبی</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">کمدی</category>
     <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
-      <value>8.8/10</value>
+      <value>7.9/10</value>
     </star-rating>
-  </programme>
-  <programme start="20261214090000 +0000" stop="20261214093300 +0000" channel="korea">
-    <title lang="fa">مروارید سرخ</title>
-    <title lang="en">Pearl in Red</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
-    <sub-title lang="fa">حقایق غیرمنتظره</sub-title>
-    <episode-num system="onscreen">S01E70</episode-num>
-    <episode-num system="xmltv_ns">0.69.</episode-num>
-    <rating>
-      <value>+14</value>
-    </rating>
-    <credits>
-      <director>Kim Seo-jung</director>
-      <actor>Park Jin-hee</actor>
-      <actor>Nam Sang-ji</actor>
-      <actor>Choi Jae-sung</actor>
-      <actor>Kim Hee-jung</actor>
-      <actor>Kim Kyung-bo</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">کره جنوبی</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">اکشن</category>
-    <category lang="fa">جنایی</category>
   </programme>
   <programme start="20261214203000 +0000" stop="20261214211600 +0000" channel="medical">
     <title lang="fa">بچه‌ها</title>
@@ -5834,24 +5779,35 @@ https://www.imdb.com/title/tt3816666/</desc>
     </credits>
     <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261215011500 +0000" stop="20261215020000 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز شانزدهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 16)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=R9IZZZ3IikA</desc>
+  <programme start="20261215093000 +0000" stop="20261215120000 +0000" channel="Podcast">
+    <title lang="fa">آیا به‌سوی بحران جهانی دیگری می‌رویم؟ | جانی هریس</title>
+    <title lang="en">Are We Heading Toward the Next Global Rupture? | Johnny Harris</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=APjIt7ig9QU</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Ryan Trahan</actor>
+      <actor>Trevor Noah</actor>
     </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261215020000 +0000" stop="20261215031500 +0000" channel="Voyage">
+  <programme start="20261215121500 +0000" stop="20261215144500 +0000" channel="Podcast">
+    <title lang="fa">چگونه دل هر کسی را به دست آوریم، اعتمادبه‌نفس و قدرت | رابرت گرین</title>
+    <title lang="en">How To Seduce Anyone, Build Confidence &amp; Become Powerful | Robert Greene</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Qv70RMUFlu0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>The Diary Of A CEO</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215161500 +0000" channel="Podcast">
     <title lang="fa">اسلاید</title>
     <title lang="en">اسلاید</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="500" height="750"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" width="500" height="750"/>
     <desc lang="fa">[زبان اصلی] هر قاب عکس قصه ای دارد ...</desc>
     <episode-num system="onscreen">S01E13</episode-num>
     <episode-num system="xmltv_ns">0.12.</episode-num>
@@ -5864,89 +5820,56 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">هنری</category>
     <category lang="fa">فرهنگی</category>
   </programme>
-  <programme start="20261215031500 +0000" stop="20261215063000 +0000" channel="Voyage">
-    <title lang="fa">کولمار، فرانسه | سرزمین رؤیایی کریسمس</title>
-    <title lang="en">Colmar, France | Christmas Wonderland</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=s-OyTqiTvW0</desc>
+  <programme start="20261215163000 +0000" stop="20261215211500 +0000" channel="Podcast">
+    <title lang="fa">چگونه سلامت روان خود را ارزیابی کنیم؟ | دکتر پل کونتی</title>
+    <title lang="en">How to Understand &amp; Assess Your Mental Health | Dr. Paul Conti</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=tLRCS48Ens4</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
-      <actor>Tourister</actor>
+      <actor>Andrew Huberman</actor>
     </credits>
-    <category lang="fa">مستند</category>
+    <category lang="fa">گفتگو محور</category>
   </programme>
-  <programme start="20261215063000 +0000" stop="20261215073000 +0000" channel="Voyage">
-    <title lang="fa">ماجراجویی در طبیعت با بیر گریلز</title>
-    <title lang="en">Running Wild with Bear Grylls</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/p1J0I7uDaWfwCh21ZEOpk27Wpak.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/Au3cmwMLwmlvqe8a611Z0KYZ0Ho.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] بیر گریلز همراه با چهره های مشهور راهی برخی از دورافتاده ترین و خشن ترین نقاط جهان می شود تا در سفرهایی پرخطر با شرایط سخت، مسیرهای دشوار و چالش های بقا روبه رو شوند و توان جسمی و روحی خود را به آزمون بگذارند ...
-----------
-https://www.imdb.com/title/tt3816666/</desc>
-    <episode-num system="onscreen">S02E05</episode-num>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
+  <programme start="20261215213000 +0000" stop="20261216000000 +0000" channel="Podcast">
+    <title lang="fa">آیا به‌سوی بحران جهانی دیگری می‌رویم؟ | جانی هریس</title>
+    <title lang="en">Are We Heading Toward the Next Global Rupture? | Johnny Harris</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=APjIt7ig9QU</desc>
     <rating>
-      <value>PG</value>
+      <value>1.0</value>
     </rating>
-    <date>2015</date>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">رئالیتی شو</category>
+    <credits>
+      <actor>Trevor Noah</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261215233000 +0000" channel="Voyage">
+    <title lang="fa">سیاره ی انسان</title>
+    <title lang="en">Human Planet</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/dDvOWXKQTAn6Fa1ALaGJGBWZKrk.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/bjhP5yIeyWMRMxJdLjBuiIf255X.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] بشر، باهوشترین عضو قلمرو موجودات جهان محسوب میشود، که درهر شش قاره سیاره زمین زندگی میکند و توانسته خودرا با هر شرایط اقلیمی وقف دهد از آبهای یخ‌زده قطب شمال بگیرید تا جنگل های جنوب شرقی آسیا و نواحی مسکونی متروپولیس همچون نیویورک. این مستند چگونگی زیست بشر در سیاره زمین و تعاملات بشری با محیط را به چالش میکشد ...</desc>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <date>2011</date>
+    <category lang="fa">مستند</category>
     <star-rating system="IMDB">
-      <value>6.9/10</value>
+      <value>9.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261215074500 +0000" stop="20261215091500 +0000" channel="Voyage">
-    <title lang="fa">ابرسازه‌های باورنکردنی فراتر از تصور</title>
-    <title lang="en">Unbelievable Megastructures That Defy Your Imagination</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=jBjUxf-7YLQ</desc>
+  <programme start="20261215234500 +0000" stop="20261216011500 +0000" channel="Voyage">
+    <title lang="fa">مکان‌های باورنکردنی و ناشناخته | دنیای گمشده</title>
+    <title lang="en">Unbelievable Places Few People Know Exist | LOST WORLD</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=p-wyDeBXGzk</desc>
     <rating>
       <value>1.0</value>
     </rating>
     <credits>
       <actor>Unknown Planet</actor>
-    </credits>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261215091500 +0000" stop="20261215100000 +0000" channel="Voyage">
-    <title lang="fa">سفر به 50 ایالت در 50 روز (روز شانزدهم)</title>
-    <title lang="en">I Visited 50 States in 50 Days (Day 16)</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=R9IZZZ3IikA</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Ryan Trahan</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="fa">مستند</category>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215111500 +0000" channel="Voyage">
-    <title lang="fa">اسلاید</title>
-    <title lang="en">اسلاید</title>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57326.20260920-204509.png" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] هر قاب عکس قصه ای دارد ...</desc>
-    <episode-num system="onscreen">S01E13</episode-num>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <date>1405</date>
-    <country lang="fa">ایران</country>
-    <category lang="fa">اجتماعی</category>
-    <category lang="fa">هنری</category>
-    <category lang="fa">فرهنگی</category>
-  </programme>
-  <programme start="20261215111500 +0000" stop="20261215143000 +0000" channel="Voyage">
-    <title lang="fa">کولمار، فرانسه | سرزمین رؤیایی کریسمس</title>
-    <title lang="en">Colmar, France | Christmas Wonderland</title>
-    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=s-OyTqiTvW0</desc>
-    <rating>
-      <value>1.0</value>
-    </rating>
-    <credits>
-      <actor>Tourister</actor>
     </credits>
     <category lang="fa">مستند</category>
   </programme>
@@ -6368,6 +6291,14 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.5/10</value>
     </star-rating>
   </programme>
+  <programme start="20261215003000 +0000" stop="20261215041700 +0000" channel="fight">
+    <title lang="fa">PGF گرپلینگ</title>
+    <title lang="en">PGF گرپلینگ</title>
+    <desc lang="fa">[زبان اصلی]</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+  </programme>
   <programme start="20261215130000 +0000" stop="20261215132500 +0000" channel="junior">
     <title lang="fa">کماندار نوجوان</title>
     <title lang="en">Robin Hood's Big Adventure</title>
@@ -6730,6 +6661,89 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">نوستالژی</category>
     <star-rating system="IMDB">
       <value>6.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215203000 +0000" stop="20261215213700 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۴</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261215230400 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت ۶</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216001300 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۲</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
     </star-rating>
   </programme>
   <programme start="20261215203000 +0000" stop="20261215211800 +0000" channel="medical">
@@ -7137,81 +7151,7 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261215010000 +0000" stop="20261215014300 +0000" channel="reality">
-    <title lang="fa">زنده ماندن در آلاسکا: زنانِ طبیعت وحشی </title>
-    <title lang="en">Surviving Alaska: Women of the Wild</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/xn0nE8npHX3Z5pgr68HwpiJcGhp.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/yTEu8g69Lool0zZjfz7cMRM8J5V.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] در پهنهٔ وحشی آلاسکا، چهار زن متفاوت با یک هدف مشترک می‌جنگند: زنده‌ماندن و شکوفا شدن در زمستانی یخ‌زده، سخت و غیرقابل‌پیش‌بینی.</desc>
-    <sub-title lang="fa">حساب‌وکتابِ زمستان</sub-title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Dallas Jenkins, Bear Grylls</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">مستند</category>
-    <category lang="fa">رئالیتی شو</category>
-  </programme>
-  <programme start="20261215020000 +0000" stop="20261215024400 +0000" channel="reality">
-    <title lang="fa">خلوتگاه طلایی آمریکا</title>
-    <title lang="en">America's Backyard Gold</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/A6nDcSiHLqB9StQdIZWaOEoHUm7.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/uRnEhTIIpn29DeFf8PgoFGdkWxu.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] برآورد می‌شود هنوز ۳ تریلیون دلار طلا در آمریکا کشف‌نشده باشد و دیو تورین می‌خواهد نشان دهد چطور می‌توان آن را پیدا کرد. از داکوتا تا جورجیا، مونتانا و کالیفرنیا، طبیعت نشانه‌های تازه‌ای از طلا را آشکار کرده است.</desc>
-    <sub-title lang="fa">بهشت راک مونتانا</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>جوی گریسفا</director>
-      <actor>Dave Turin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">مستند</category>
-    <category lang="fa">رازآلود</category>
-    <category lang="fa">رئالیتی شو</category>
-    <star-rating system="IMDB">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261215024500 +0000" stop="20261215033100 +0000" channel="reality">
-    <title lang="fa">زندگی‌های پنهان همسران مورمون: اورنج کانتی </title>
-    <title lang="en">The Secret Lives of Mormon Wives: Orange County</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/qZZyO6qxAqCixvRb7mJUZ3pr1RR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] گروهی از مادران جوان در اورنج کانتی میان ایمان، هویت و تغییر درگیرند. با فاش شدن رازها و رسوایی‌ها، دوستی‌ها و خانواده‌ها از هم می‌پاشد و این زنان برای ساختن پاسخ خود به #MomTok کنار هم می‌آیند.</desc>
-    <sub-title lang="fa">کتاب جدایی</sub-title>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Park Jin-kyung, Moon Sang-don</director>
-      <actor>Ashleigh Pease</actor>
-      <actor>Aspyn Ovard</actor>
-      <actor>Avery Woods</actor>
-      <actor>Bobbi Althoff</actor>
-      <actor>Jen Affleck</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">رئالیتی شو</category>
-    <star-rating system="IMDB">
-      <value>3.3/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261215043000 +0000" stop="20261215051400 +0000" channel="reality">
+  <programme start="20261215203000 +0000" stop="20261215211400 +0000" channel="reality">
     <title lang="fa">نقشه شیطان</title>
     <title lang="en">The Devil's Plan</title>
     <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
@@ -7240,15 +7180,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261215060000 +0000" stop="20261215064800 +0000" channel="reality">
+  <programme start="20261215220000 +0000" stop="20261215224600 +0000" channel="reality">
     <title lang="fa">بیشتر زنده بودن</title>
     <title lang="en">Outlast</title>
     <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
-    <sub-title lang="fa">دورِ خلیج</sub-title>
-    <episode-num system="onscreen">S02E02</episode-num>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <sub-title lang="fa">دو نبرد هم‌زمان</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -7262,103 +7202,25 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261215070000 +0000" stop="20261215083200 +0000" channel="reality">
-    <title lang="fa">بیانسه در جشنواره «مید این آمریکا»ی بادوایزر</title>
-    <title lang="en">Beyoncé: Live at Budweiser Made in America Festival</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/zraTcy1X5fp5316OGPkw5v2wrKH.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/m0K3x3cuU5QMY9jBzZRyKpHqhY4.jpg" width="500" height="750"/>
-    <desc lang="fa">[زبان اصلی] بیانسه با اجرایی خیره‌کننده روی صحنه راکی می‌درخشد.</desc>
+  <programme start="20261215230000 +0000" stop="20261215235900 +0000" channel="reality">
+    <title lang="fa"> لیدی گاگا</title>
+    <title lang="en">Vevo Presents: Lady Gaga: artRave</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/tFOPaOxBWDcTwXC7mLwSQ4X6d44.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/kRS0UK2vnRMWuBElaO020j92ihu.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] مراسم رونمایی آرت‌ریو لیدی گاگا برای آلبوم Artpop در سال ۲۰۱۳، در گلخانهٔ محرمانهٔ داگال در بروکلین نیویارد نیویورک برگزار شد و به‌صورت زنده از Vevo پخش و بعداً بازپخش شد.</desc>
     <rating>
       <value>+13</value>
     </rating>
     <credits>
-      <director>Beyoncé</director>
-      <actor>Beyoncé</actor>
-      <actor>Ashley Everett</actor>
-      <actor>Hannah Douglass</actor>
-      <actor>Kim Gingras</actor>
-      <actor>Kimmie Gipson</actor>
+      <director>Alex Coletti</director>
+      <actor>Lady Gaga</actor>
     </credits>
-    <date>2015</date>
+    <date>2013</date>
     <country lang="fa">آمریکا</country>
     <category lang="fa">مستند</category>
     <category lang="fa">موزیکال</category>
     <star-rating system="IMDB">
-      <value>9.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261215090000 +0000" stop="20261215094300 +0000" channel="reality">
-    <title lang="fa">زنده ماندن در آلاسکا: زنانِ طبیعت وحشی </title>
-    <title lang="en">Surviving Alaska: Women of the Wild</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/xn0nE8npHX3Z5pgr68HwpiJcGhp.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/yTEu8g69Lool0zZjfz7cMRM8J5V.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] در پهنهٔ وحشی آلاسکا، چهار زن متفاوت با یک هدف مشترک می‌جنگند: زنده‌ماندن و شکوفا شدن در زمستانی یخ‌زده، سخت و غیرقابل‌پیش‌بینی.</desc>
-    <sub-title lang="fa">حساب‌وکتابِ زمستان</sub-title>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Dallas Jenkins, Bear Grylls</director>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">ماجراجویی</category>
-    <category lang="fa">مستند</category>
-    <category lang="fa">رئالیتی شو</category>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215104400 +0000" channel="reality">
-    <title lang="fa">خلوتگاه طلایی آمریکا</title>
-    <title lang="en">America's Backyard Gold</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/A6nDcSiHLqB9StQdIZWaOEoHUm7.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/uRnEhTIIpn29DeFf8PgoFGdkWxu.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] برآورد می‌شود هنوز ۳ تریلیون دلار طلا در آمریکا کشف‌نشده باشد و دیو تورین می‌خواهد نشان دهد چطور می‌توان آن را پیدا کرد. از داکوتا تا جورجیا، مونتانا و کالیفرنیا، طبیعت نشانه‌های تازه‌ای از طلا را آشکار کرده است.</desc>
-    <sub-title lang="fa">بهشت راک مونتانا</sub-title>
-    <episode-num system="onscreen">S01E08</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <rating>
-      <value>G</value>
-    </rating>
-    <credits>
-      <director>جوی گریسفا</director>
-      <actor>Dave Turin</actor>
-    </credits>
-    <date>2024</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">مستند</category>
-    <category lang="fa">رازآلود</category>
-    <category lang="fa">رئالیتی شو</category>
-    <star-rating system="IMDB">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261215104500 +0000" stop="20261215113100 +0000" channel="reality">
-    <title lang="fa">زندگی‌های پنهان همسران مورمون: اورنج کانتی </title>
-    <title lang="en">The Secret Lives of Mormon Wives: Orange County</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/qZZyO6qxAqCixvRb7mJUZ3pr1RR.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/rEcJkRhfs663zsjWCJhtsbRWv7g.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس اختصاصی] گروهی از مادران جوان در اورنج کانتی میان ایمان، هویت و تغییر درگیرند. با فاش شدن رازها و رسوایی‌ها، دوستی‌ها و خانواده‌ها از هم می‌پاشد و این زنان برای ساختن پاسخ خود به #MomTok کنار هم می‌آیند.</desc>
-    <sub-title lang="fa">کتاب جدایی</sub-title>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <rating>
-      <value>+17</value>
-    </rating>
-    <credits>
-      <director>Park Jin-kyung, Moon Sang-don</director>
-      <actor>Ashleigh Pease</actor>
-      <actor>Aspyn Ovard</actor>
-      <actor>Avery Woods</actor>
-      <actor>Bobbi Althoff</actor>
-      <actor>Jen Affleck</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">آمریکا</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">رئالیتی شو</category>
-    <star-rating system="IMDB">
-      <value>3.3/10</value>
+      <value>8.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261215214500 +0000" stop="20261215223000 +0000" channel="series">
@@ -7601,6 +7463,150 @@ https://www.imdb.com/title/tt3816666/</desc>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261216001500 +0000" stop="20261216024500 +0000" channel="Podcast">
+    <title lang="fa">چگونه دل هر کسی را به دست آوریم، اعتمادبه‌نفس و قدرت | رابرت گرین</title>
+    <title lang="en">How To Seduce Anyone, Build Confidence &amp; Become Powerful | Robert Greene</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Qv70RMUFlu0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>The Diary Of A CEO</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216041500 +0000" channel="Podcast">
+    <title lang="fa">اسلاید</title>
+    <title lang="en">اسلاید</title>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/backdrops/seid-57510.20260921-224916.png" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] هر قاب عکس قصه ای دارد ...</desc>
+    <episode-num system="onscreen">S01E13</episode-num>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <date>1405</date>
+    <country lang="fa">ایران</country>
+    <category lang="fa">اجتماعی</category>
+    <category lang="fa">هنری</category>
+    <category lang="fa">فرهنگی</category>
+  </programme>
+  <programme start="20261216043000 +0000" stop="20261216091500 +0000" channel="Podcast">
+    <title lang="fa">چگونه سلامت روان خود را ارزیابی کنیم؟ | دکتر پل کونتی</title>
+    <title lang="en">How to Understand &amp; Assess Your Mental Health | Dr. Paul Conti</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=tLRCS48Ens4</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Andrew Huberman</actor>
+    </credits>
+    <category lang="fa">گفتگو محور</category>
+  </programme>
+  <programme start="20261216011500 +0000" stop="20261216020000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز هفدهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 17)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=T9Kh19VN1B0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216024500 +0000" channel="Voyage">
+    <title lang="fa">با 100 دلار در ویتنام چه میتوان کرد؟ | ارزان‌ترین کشور جهان</title>
+    <title lang="en">What Can $100 Get in VIETNAM | World's Cheapest Country</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Mp-v65Fl9HM</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Brett Conti</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216024500 +0000" stop="20261216063000 +0000" channel="Voyage">
+    <title lang="fa">سوئیس را فراموش کنید؛ اینجا برگن، نروژ است!</title>
+    <title lang="en">Forget Switzerland, This Is BERGEN, NORWAY</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pnlu-7MLWeE</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216063000 +0000" stop="20261216073000 +0000" channel="Voyage">
+    <title lang="fa">سیاره ی انسان</title>
+    <title lang="en">Human Planet</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/dDvOWXKQTAn6Fa1ALaGJGBWZKrk.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/bjhP5yIeyWMRMxJdLjBuiIf255X.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] بشر، باهوشترین عضو قلمرو موجودات جهان محسوب میشود، که درهر شش قاره سیاره زمین زندگی میکند و توانسته خودرا با هر شرایط اقلیمی وقف دهد از آبهای یخ‌زده قطب شمال بگیرید تا جنگل های جنوب شرقی آسیا و نواحی مسکونی متروپولیس همچون نیویورک. این مستند چگونگی زیست بشر در سیاره زمین و تعاملات بشری با محیط را به چالش میکشد ...</desc>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <date>2011</date>
+    <category lang="fa">مستند</category>
+    <star-rating system="IMDB">
+      <value>9.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261216074500 +0000" stop="20261216091500 +0000" channel="Voyage">
+    <title lang="fa">مکان‌های باورنکردنی و ناشناخته | دنیای گمشده</title>
+    <title lang="en">Unbelievable Places Few People Know Exist | LOST WORLD</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=p-wyDeBXGzk</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Unknown Planet</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216091500 +0000" stop="20261216100000 +0000" channel="Voyage">
+    <title lang="fa">سفر به 50 ایالت در 50 روز (روز هفدهم)</title>
+    <title lang="en">I Visited 50 States in 50 Days (Day 17)</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=T9Kh19VN1B0</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Ryan Trahan</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216104500 +0000" channel="Voyage">
+    <title lang="fa">با 100 دلار در ویتنام چه میتوان کرد؟ | ارزان‌ترین کشور جهان</title>
+    <title lang="en">What Can $100 Get in VIETNAM | World's Cheapest Country</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=Mp-v65Fl9HM</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Brett Conti</actor>
+    </credits>
+    <category lang="fa">مستند</category>
+  </programme>
+  <programme start="20261216104500 +0000" stop="20261216143000 +0000" channel="Voyage">
+    <title lang="fa">سوئیس را فراموش کنید؛ اینجا برگن، نروژ است!</title>
+    <title lang="en">Forget Switzerland, This Is BERGEN, NORWAY</title>
+    <desc lang="fa">[زیرنویس اختصاصی] https://www.youtube.com/watch?v=pnlu-7MLWeE</desc>
+    <rating>
+      <value>1.0</value>
+    </rating>
+    <credits>
+      <actor>Tourister</actor>
+    </credits>
+    <category lang="fa">مستند</category>
   </programme>
   <programme start="20261216001500 +0000" stop="20261216015800 +0000" channel="cinema">
     <title lang="fa">تعویض کریسمس</title>
@@ -8592,6 +8598,89 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
+  <programme start="20261216203000 +0000" stop="20261216213800 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216230400 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261216233000 +0000" stop="20261217001900 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۳</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261216203000 +0000" stop="20261216212200 +0000" channel="medical">
     <title lang="fa">بچه‌ها</title>
     <title lang="en">Babies</title>
@@ -9022,6 +9111,78 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
+  <programme start="20261216203000 +0000" stop="20261216211700 +0000" channel="reality">
+    <title lang="fa">نقشه شیطان</title>
+    <title lang="en">The Devil's Plan</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] هفت روز حبس در انزوا؛ چند نابغه از گیمر و وکیل تا سلبریتی و استراتژیست در نبردی نفس‌گیر از منطق، استنتاج و جنگ روانی رقابت می‌کنند. با اتحادهای متغیر، رازهای پنهان و جایزه‌ای تا ۵۰۰ میلیون وون، فقط زیرک‌ترین نفر دوام می‌آورد.</desc>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Jeong Jong-yeon</director>
+      <actor>Kim Dong-jae</actor>
+      <actor>Ha Seok-jin</actor>
+      <actor>Jung Hyun-gyu</actor>
+      <actor>Shindong</actor>
+      <actor>Hong Jin-ho</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216224900 +0000" channel="reality">
+    <title lang="fa">بیشتر زنده بودن</title>
+    <title lang="en">Outlast</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
+    <sub-title lang="fa">بچه‌ی جدید</sub-title>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>مت پکستون</director>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217004400 +0000" channel="reality">
+    <title lang="fa">سلین دیون - تور جهانی «ریسک کردن»</title>
+    <title lang="en">Celine: Taking Chances World Tour - The Concert</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/coE9Jn7eT7bC3hHNdyxLUeebzkY.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/2noKFD4ph2c7D8iUbKS5wYk9bXD.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] با تماشای «Taking Chances World Tour: The Concert»، همراه سلین دیون در تور رکوردشکن و پرفروش ۲۰۰۸-۲۰۰۹ او سفر کنید؛ اجرایی پرشور از بزرگ‌ترین ترانه‌هایش، از «I Drove All Night» تا «My Heart Will Go On»، در میان موسیقی‌دانان و رقصندگان، با لحظاتی جادویی و احساسی.</desc>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Jean Lamoureux</director>
+      <actor>Céline Dion</actor>
+    </credits>
+    <date>2010</date>
+    <country lang="fa">کانادا</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261216214500 +0000" stop="20261216223000 +0000" channel="series">
     <title lang="fa">۹۱۱</title>
     <title lang="en">9-1-1</title>
@@ -9325,124 +9486,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261217003000 +0000" stop="20261217011500 +0000" channel="China">
-    <title lang="fa">عشق پنهان</title>
-    <title lang="en">The Hidden Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
-    <sub-title lang="fa">قسمت اول</sub-title>
-    <episode-num system="onscreen">S01E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>مو شیانگ تونگ شیو</director>
-      <actor>Zhai Yiying</actor>
-      <actor>Shen Haonan</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217013000 +0000" stop="20261217021500 +0000" channel="China">
-    <title lang="fa">نبوغ خونین </title>
-    <title lang="en">Bloody Smart</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wrN0uv925L3RqtrhNQyyrxK5jtK.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gXMmTQZFk7XZotVse4dCGfowkm7.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در شهری که قوانین سخت دانش‌آموزان را به «نسخهٔ ایده‌آل» خود بدل می‌کند، درختی پنهان با میوه‌های سرخ می‌روید. پسری مرموز با لباس سیاه این میوه‌ها را فقط به نیازمندان می‌رساند؛ میوه‌ها آرزوهای سرکوب‌شده را بیدار می‌کنند و آرام‌آرام شهر را به فروپاشی می‌کشانند.</desc>
-    <sub-title lang="fa">قسمت دهم</sub-title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Chai Jidan</director>
-      <actor>Gigi Leung Wing-kei</actor>
-      <actor>Buffy Chen</actor>
-      <actor>JN Yu</actor>
-      <actor>Liu Hsiu-fu</actor>
-      <actor>Cheng Wei-ling</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">تایوان</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217023000 +0000" stop="20261217031700 +0000" channel="China">
-    <title lang="fa">رویا</title>
-    <title lang="en">Dream</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/trLfT9JbejqH6eQYbDwzcIVYUFG.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/60VJNlmyDUtpZlv2cdAKlNrXu7T.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سال‌ها پیش، شن لشویی زندگی کارگران کارخانه آبجوسازی شهر قدیم را ثبت کرده بود. حالا به لا‌سیتی برمی‌گردد، دوباره دوربینش را برمی‌دارد و لابه‌لای گذشته‌های فراموش‌شده می‌گردد. او با مرور سرنوشت آدم‌هایی که زمانی سوژه‌اش بودند، رازهای پنهان در دل زمان را آشکار می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۱۵</sub-title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Liu Shishi</actor>
-      <actor>Hu Xianxu</actor>
-      <actor>Li Naiwen</actor>
-      <actor>Huang Xiaolei</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217033000 +0000" stop="20261217041500 +0000" channel="China">
-    <title lang="fa">آفرینش عدالت</title>
-    <title lang="en">Forging Justice</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/elfvJ7Quc5ffx1SK59UFEa5dRkQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/35VM9Weh0jzBOmNsRtHGTiUGAIC.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در سال‌های آغازین اصلاحات و گشایش چین، پنج فارغ‌التحصیل حقوق—چن یژونگ، یو گائویوان، لو زمینگ، شیا یینگ‌جی و ژانگ لی‌هویی—هرکدام راهی متفاوت در دستگاه قضایی پیش گرفتند.</desc>
-    <sub-title lang="fa">قسمت ۲۰</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Zhao Dongling</director>
-      <actor>Johnny Huang</actor>
-      <actor>Jiang Qiming</actor>
-      <actor>Jiang Peiyao</actor>
-      <actor>Karlina Zhang</actor>
-      <actor>Yan Peilun</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217043000 +0000" stop="20261217051600 +0000" channel="China">
+  <programme start="20261217203000 +0000" stop="20261217211600 +0000" channel="China">
     <title lang="fa">نظارت طولانی</title>
     <title lang="en">The Long Watch</title>
     <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۱۷</sub-title>
-    <episode-num system="onscreen">S01E17</episode-num>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <sub-title lang="fa">قسمت ۱۸</sub-title>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -9462,15 +9514,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261217053000 +0000" stop="20261217054300 +0000" channel="China">
+  <programme start="20261217213000 +0000" stop="20261217214300 +0000" channel="China">
     <title lang="fa">تجدید دیدار در گذر زمان</title>
     <title lang="en">Reunion Across Time</title>
     <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
-    <sub-title lang="fa">قسمت ۱۹</sub-title>
-    <episode-num system="onscreen">S01E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <sub-title lang="fa">قسمت ۲۰</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
     <rating>
       <value>+14</value>
     </rating>
@@ -9488,15 +9540,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261217063000 +0000" stop="20261217071200 +0000" channel="China">
+  <programme start="20261217223000 +0000" stop="20261217231100 +0000" channel="China">
     <title lang="fa">سرعت و عشق</title>
     <title lang="en">Speed and Love</title>
     <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
-    <sub-title lang="fa">قسمت ۳</sub-title>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <sub-title lang="fa">قسمت ۴</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
     <rating>
       <value>+15</value>
     </rating>
@@ -9513,15 +9565,15 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>8.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261217073000 +0000" stop="20261217080700 +0000" channel="China">
+  <programme start="20261217233000 +0000" stop="20261218000800 +0000" channel="China">
     <title lang="fa">ملاقات با شما</title>
     <title lang="en">Meeting You</title>
     <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
     <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
     <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
-    <sub-title lang="fa">قسمت ۱۵</sub-title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <sub-title lang="fa">قسمت ۱۶</sub-title>
+    <episode-num system="onscreen">S01E16</episode-num>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
     <rating>
       <value>+13</value>
     </rating>
@@ -9540,115 +9592,6 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217083000 +0000" stop="20261217091500 +0000" channel="China">
-    <title lang="fa">عشق پنهان</title>
-    <title lang="en">The Hidden Love</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
-    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
-    <sub-title lang="fa">قسمت اول</sub-title>
-    <episode-num system="onscreen">S01E07</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>مو شیانگ تونگ شیو</director>
-      <actor>Zhai Yiying</actor>
-      <actor>Shen Haonan</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>8.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217093000 +0000" stop="20261217101500 +0000" channel="China">
-    <title lang="fa">نبوغ خونین </title>
-    <title lang="en">Bloody Smart</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/wrN0uv925L3RqtrhNQyyrxK5jtK.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/gXMmTQZFk7XZotVse4dCGfowkm7.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در شهری که قوانین سخت دانش‌آموزان را به «نسخهٔ ایده‌آل» خود بدل می‌کند، درختی پنهان با میوه‌های سرخ می‌روید. پسری مرموز با لباس سیاه این میوه‌ها را فقط به نیازمندان می‌رساند؛ میوه‌ها آرزوهای سرکوب‌شده را بیدار می‌کنند و آرام‌آرام شهر را به فروپاشی می‌کشانند.</desc>
-    <sub-title lang="fa">قسمت دهم</sub-title>
-    <episode-num system="onscreen">S01E10</episode-num>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Chai Jidan</director>
-      <actor>Gigi Leung Wing-kei</actor>
-      <actor>Buffy Chen</actor>
-      <actor>JN Yu</actor>
-      <actor>Liu Hsiu-fu</actor>
-      <actor>Cheng Wei-ling</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">تایوان</country>
-    <category lang="fa">فانتزی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217103000 +0000" stop="20261217111700 +0000" channel="China">
-    <title lang="fa">رویا</title>
-    <title lang="en">Dream</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/trLfT9JbejqH6eQYbDwzcIVYUFG.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/60VJNlmyDUtpZlv2cdAKlNrXu7T.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] سال‌ها پیش، شن لشویی زندگی کارگران کارخانه آبجوسازی شهر قدیم را ثبت کرده بود. حالا به لا‌سیتی برمی‌گردد، دوباره دوربینش را برمی‌دارد و لابه‌لای گذشته‌های فراموش‌شده می‌گردد. او با مرور سرنوشت آدم‌هایی که زمانی سوژه‌اش بودند، رازهای پنهان در دل زمان را آشکار می‌کند.</desc>
-    <sub-title lang="fa">قسمت ۱۵</sub-title>
-    <episode-num system="onscreen">S01E15</episode-num>
-    <episode-num system="xmltv_ns">0.14.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <actor>Liu Shishi</actor>
-      <actor>Hu Xianxu</actor>
-      <actor>Li Naiwen</actor>
-      <actor>Huang Xiaolei</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">درام</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261217113000 +0000" stop="20261217121500 +0000" channel="China">
-    <title lang="fa">آفرینش عدالت</title>
-    <title lang="en">Forging Justice</title>
-    <icon src="https://image.tmdb.org/t/p/w1280/elfvJ7Quc5ffx1SK59UFEa5dRkQ.jpg" width="780" height="439"/>
-    <icon src="https://image.tmdb.org/t/p/w300/35VM9Weh0jzBOmNsRtHGTiUGAIC.jpg" width="500" height="750"/>
-    <desc lang="fa">[زیرنویس] در سال‌های آغازین اصلاحات و گشایش چین، پنج فارغ‌التحصیل حقوق—چن یژونگ، یو گائویوان، لو زمینگ، شیا یینگ‌جی و ژانگ لی‌هویی—هرکدام راهی متفاوت در دستگاه قضایی پیش گرفتند.</desc>
-    <sub-title lang="fa">قسمت ۲۰</sub-title>
-    <episode-num system="onscreen">S01E20</episode-num>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <rating>
-      <value>+15</value>
-    </rating>
-    <credits>
-      <director>Zhao Dongling</director>
-      <actor>Johnny Huang</actor>
-      <actor>Jiang Qiming</actor>
-      <actor>Jiang Peiyao</actor>
-      <actor>Karlina Zhang</actor>
-      <actor>Yan Peilun</actor>
-    </credits>
-    <date>2026</date>
-    <country lang="fa">چین</country>
-    <category lang="fa">کمدی</category>
-    <category lang="fa">جنایی</category>
-    <category lang="fa">رازآلود</category>
-    <star-rating system="IMDB">
-      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261217003000 +0000" stop="20261217021700 +0000" channel="cinema">
@@ -10379,6 +10322,89 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
+  <programme start="20261217203000 +0000" stop="20261217213600 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۶</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217231000 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت ۸</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261217233000 +0000" stop="20261218001500 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۴</sub-title>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261217203000 +0000" stop="20261217212200 +0000" channel="medical">
     <title lang="fa">بچه‌ها</title>
     <title lang="en">Babies</title>
@@ -10825,6 +10851,82 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
+  <programme start="20261217203000 +0000" stop="20261217211700 +0000" channel="reality">
+    <title lang="fa">نقشه شیطان</title>
+    <title lang="en">The Devil's Plan</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] هفت روز حبس در انزوا؛ چند نابغه از گیمر و وکیل تا سلبریتی و استراتژیست در نبردی نفس‌گیر از منطق، استنتاج و جنگ روانی رقابت می‌کنند. با اتحادهای متغیر، رازهای پنهان و جایزه‌ای تا ۵۰۰ میلیون وون، فقط زیرک‌ترین نفر دوام می‌آورد.</desc>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Jeong Jong-yeon</director>
+      <actor>Kim Dong-jae</actor>
+      <actor>Ha Seok-jin</actor>
+      <actor>Jung Hyun-gyu</actor>
+      <actor>Shindong</actor>
+      <actor>Hong Jin-ho</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261217220000 +0000" stop="20261217225000 +0000" channel="reality">
+    <title lang="fa">بیشتر زنده بودن</title>
+    <title lang="en">Outlast</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
+    <sub-title lang="fa">جزر و مد در حال تغییر است</sub-title>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>مت پکستون</director>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218004000 +0000" channel="reality">
+    <title lang="fa">کنسرت گروه 2PM</title>
+    <title lang="en">2PM - 2026 Concert 'The Return' in Incheon</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/coE9Jn7eT7bC3hHNdyxLUeebzkY.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/1zlvMjqY2gVfTY28F7bZOV1E3oA.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] Bring Me the Horizon در ۵ سپتامبر ۲۰۲۶ روی صحنه پالکو موندو در راک این ریو اجرا کرد.</desc>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>Yoon Dong Oh</director>
+      <actor>JUN. K</actor>
+      <actor>NICHKHUN</actor>
+      <actor>TAECYEON</actor>
+      <actor>WOOYOUNG</actor>
+      <actor>JUNHO</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>9.0/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261217214500 +0000" stop="20261217223000 +0000" channel="series">
     <title lang="fa">۹۱۱</title>
     <title lang="en">9-1-1</title>
@@ -10870,6 +10972,114 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">درام</category>
     <category lang="fa">اکشن</category>
     <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218211600 +0000" channel="China">
+    <title lang="fa">نظارت طولانی</title>
+    <title lang="en">The Long Watch</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۱۹</sub-title>
+    <episode-num system="onscreen">S01E19</episode-num>
+    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Priest</director>
+      <actor>Wang Kai</actor>
+      <actor>Peng Yuchang</actor>
+      <actor>Ou Hao</actor>
+      <actor>Zhou Yiran</actor>
+      <actor>Zu Feng</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218214300 +0000" channel="China">
+    <title lang="fa">تجدید دیدار در گذر زمان</title>
+    <title lang="en">Reunion Across Time</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
+    <sub-title lang="fa">قسمت ۲۱</sub-title>
+    <episode-num system="onscreen">S01E21</episode-num>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Mikael Salomon</director>
+      <actor>Xu Xiaonuo</actor>
+      <actor>Yu Xuanchen</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>10.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218231200 +0000" channel="China">
+    <title lang="fa">سرعت و عشق</title>
+    <title lang="en">Speed and Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Yu Shuxin</actor>
+      <actor>He Yu</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000800 +0000" channel="China">
+    <title lang="fa">ملاقات با شما</title>
+    <title lang="en">Meeting You</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
+    <sub-title lang="fa">قسمت ۱۷</sub-title>
+    <episode-num system="onscreen">S01E17</episode-num>
+    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Zheng Yi</director>
+      <actor>Guo Junchen</actor>
+      <actor>Wan Peng</actor>
+      <actor>Jin Shikang</actor>
+      <actor>Li Ao</actor>
+      <actor>Lu Yongzhuo</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
@@ -11558,6 +11768,89 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
+  <programme start="20261218203000 +0000" stop="20261218213800 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230100 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت ۹</sub-title>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219001700 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۵</sub-title>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261218203000 +0000" stop="20261218212100 +0000" channel="medical">
     <title lang="fa">بچه‌ها</title>
     <title lang="en">Babies</title>
@@ -11936,6 +12229,83 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
+  <programme start="20261218203000 +0000" stop="20261218213900 +0000" channel="reality">
+    <title lang="fa">نقشه شیطان</title>
+    <title lang="en">The Devil's Plan</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] هفت روز حبس در انزوا؛ چند نابغه از گیمر و وکیل تا سلبریتی و استراتژیست در نبردی نفس‌گیر از منطق، استنتاج و جنگ روانی رقابت می‌کنند. با اتحادهای متغیر، رازهای پنهان و جایزه‌ای تا ۵۰۰ میلیون وون، فقط زیرک‌ترین نفر دوام می‌آورد.</desc>
+    <sub-title lang="fa">قسمت ششم</sub-title>
+    <episode-num system="onscreen">S02E06</episode-num>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Jeong Jong-yeon</director>
+      <actor>Kim Dong-jae</actor>
+      <actor>Ha Seok-jin</actor>
+      <actor>Jung Hyun-gyu</actor>
+      <actor>Shindong</actor>
+      <actor>Hong Jin-ho</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218224500 +0000" channel="reality">
+    <title lang="fa">بیشتر زنده بودن</title>
+    <title lang="en">Outlast</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
+    <sub-title lang="fa">استرسِ روزمره</sub-title>
+    <episode-num system="onscreen">S02E06</episode-num>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>مت پکستون</director>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219005400 +0000" channel="reality">
+    <title lang="fa">برینگ می دِ هورایزن</title>
+    <title lang="en">Bring Me the Horizon: L.I.V.E. in São Paulo</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/6aGvEVWA90gIXrDFW3ziyn5e9Cq.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/kzhKNKn9bWsaDhywHBBLEbzPfNU.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] مستند اجرای بزرگ و نفس‌گیر Bring Me The Horizon در سائوپائولو، با ۵۰ هزار تماشاگر، دنیای بصری POST HUMAN را گسترش می‌دهد و با تصاویر سینمایی و ویدئوهای هواداران، سفری پرشور از Sempiternal تا POST HUMAN را پیش چشم می‌گذارد.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Oliver Sykes, CiRCUS HEaD</director>
+      <actor>Oliver Sykes</actor>
+      <actor>Lee Malia</actor>
+      <actor>Matt Kean</actor>
+      <actor>Matt Nicholls</actor>
+      <actor>John Jones</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">برزیل</country>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261218214500 +0000" stop="20261218223000 +0000" channel="series">
     <title lang="fa">۹۱۱</title>
     <title lang="en">9-1-1</title>
@@ -11981,6 +12351,114 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">درام</category>
     <category lang="fa">اکشن</category>
     <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219211600 +0000" channel="China">
+    <title lang="fa">نظارت طولانی</title>
+    <title lang="en">The Long Watch</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۲۰</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Priest</director>
+      <actor>Wang Kai</actor>
+      <actor>Peng Yuchang</actor>
+      <actor>Ou Hao</actor>
+      <actor>Zhou Yiran</actor>
+      <actor>Zu Feng</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219214300 +0000" channel="China">
+    <title lang="fa">تجدید دیدار در گذر زمان</title>
+    <title lang="en">Reunion Across Time</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
+    <sub-title lang="fa">قسمت ۲۲</sub-title>
+    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Mikael Salomon</director>
+      <actor>Xu Xiaonuo</actor>
+      <actor>Yu Xuanchen</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>10.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219231400 +0000" channel="China">
+    <title lang="fa">سرعت و عشق</title>
+    <title lang="en">Speed and Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
+    <sub-title lang="fa">قسمت ششم</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Yu Shuxin</actor>
+      <actor>He Yu</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220001100 +0000" channel="China">
+    <title lang="fa">ملاقات با شما</title>
+    <title lang="en">Meeting You</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
+    <sub-title lang="fa">قسمت ۱۸</sub-title>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Zheng Yi</director>
+      <actor>Guo Junchen</actor>
+      <actor>Wan Peng</actor>
+      <actor>Jin Shikang</actor>
+      <actor>Li Ao</actor>
+      <actor>Lu Yongzhuo</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">رازآلود</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
     </star-rating>
@@ -12642,6 +13120,89 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>6.9/10</value>
     </star-rating>
   </programme>
+  <programme start="20261219203000 +0000" stop="20261219213300 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۸</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230100 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000900 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۶</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261219203000 +0000" stop="20261219211900 +0000" channel="medical">
     <title lang="fa">بچه‌ها</title>
     <title lang="en">Babies</title>
@@ -13030,6 +13591,81 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.8/10</value>
     </star-rating>
   </programme>
+  <programme start="20261219203000 +0000" stop="20261219215200 +0000" channel="reality">
+    <title lang="fa">نقشه شیطان</title>
+    <title lang="en">The Devil's Plan</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] هفت روز حبس در انزوا؛ چند نابغه از گیمر و وکیل تا سلبریتی و استراتژیست در نبردی نفس‌گیر از منطق، استنتاج و جنگ روانی رقابت می‌کنند. با اتحادهای متغیر، رازهای پنهان و جایزه‌ای تا ۵۰۰ میلیون وون، فقط زیرک‌ترین نفر دوام می‌آورد.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Jeong Jong-yeon</director>
+      <actor>Kim Dong-jae</actor>
+      <actor>Ha Seok-jin</actor>
+      <actor>Jung Hyun-gyu</actor>
+      <actor>Shindong</actor>
+      <actor>Hong Jin-ho</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219224500 +0000" channel="reality">
+    <title lang="fa">بیشتر زنده بودن</title>
+    <title lang="en">Outlast</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
+    <sub-title lang="fa">ملاقات با دشمن</sub-title>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>مت پکستون</director>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220003000 +0000" channel="reality">
+    <title lang="fa">مگادث: اجرای زنده «راست این پیس» </title>
+    <title lang="en">Megadeth: Rust in Peace Live</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/cUtF5ddlCBVyloMNwXSrRPpPG2h.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aFUFLpwjgAhSoHJ6O0cEfbYAaMv.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] در مارس ۲۰۱۰، مگادث برای جشن بیستمین سالگرد آلبوم کلاسیک Rust In Peace به تور رفت. این اجرا در شب پایانی تور و در هالیوود پالادیوم ضبط شد؛ جایی نزدیک به محل شکل‌گیری گروه. آن‌ها آلبوم را کامل، همراه با قطعات محبوبی مثل Holy Wars، Hangar 18، Trust و Symphony of Destruction اجرا کردند.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Kerry Asmussen</director>
+      <actor>Dave Mustaine</actor>
+      <actor>David Ellefson</actor>
+      <actor>Chris Broderick</actor>
+      <actor>Shawn Drover</actor>
+    </credits>
+    <date>2010</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>6.5/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261219214500 +0000" stop="20261219223000 +0000" channel="series">
     <title lang="fa">۹۱۱</title>
     <title lang="en">9-1-1</title>
@@ -13077,6 +13713,334 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">ماجراجویی</category>
     <star-rating system="IMDB">
       <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220011500 +0000" channel="China">
+    <title lang="fa">عشق پنهان</title>
+    <title lang="en">The Hidden Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
+    <sub-title lang="fa">قسمت اول</sub-title>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>مو شیانگ تونگ شیو</director>
+      <actor>Zhai Yiying</actor>
+      <actor>Shen Haonan</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220021500 +0000" channel="China">
+    <title lang="fa">جنگجویان زاده‌ی باد</title>
+    <title lang="en">Wind-Born Warriors</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sgC8hgeZl1ZEjn2xAXGyFC86U6N.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/hr12kzoC8d6gGnPHWcXSDu1xCK2.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] فرمانده تیپ شو لینگ‌جون مأمور اجرای طرح تحول نظامی می‌شود. با وجود دشواری‌ها، به فرمانده گردان گوو زیجیان اعتماد می‌کند؛ کسی که پس از یک حادثه تمرینی گذشته، خود را ثابت می‌کند. در یک رزمایش سرنوشت‌ساز، با تاکتیک‌های نوآورانه ورق را برمی‌گردانند.</desc>
+    <sub-title lang="fa">قسمت سوم</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Chai Jidan</director>
+      <actor>Ou Hao</actor>
+      <actor>Lyric Lan</actor>
+      <actor>Liu Yijun</actor>
+      <actor>Xu Honghao</actor>
+      <actor>Fu Chengpeng</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220031700 +0000" channel="China">
+    <title lang="fa">رویا</title>
+    <title lang="en">Dream</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/trLfT9JbejqH6eQYbDwzcIVYUFG.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/60VJNlmyDUtpZlv2cdAKlNrXu7T.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] سال‌ها پیش، شن لشویی زندگی کارگران کارخانه آبجوسازی شهر قدیم را ثبت کرده بود. حالا به لا‌سیتی برمی‌گردد، دوباره دوربینش را برمی‌دارد و لابه‌لای گذشته‌های فراموش‌شده می‌گردد. او با مرور سرنوشت آدم‌هایی که زمانی سوژه‌اش بودند، رازهای پنهان در دل زمان را آشکار می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۱۸</sub-title>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Liu Shishi</actor>
+      <actor>Hu Xianxu</actor>
+      <actor>Li Naiwen</actor>
+      <actor>Huang Xiaolei</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220041500 +0000" channel="China">
+    <title lang="fa">آفرینش عدالت</title>
+    <title lang="en">Forging Justice</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/elfvJ7Quc5ffx1SK59UFEa5dRkQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/35VM9Weh0jzBOmNsRtHGTiUGAIC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در سال‌های آغازین اصلاحات و گشایش چین، پنج فارغ‌التحصیل حقوق—چن یژونگ، یو گائویوان، لو زمینگ، شیا یینگ‌جی و ژانگ لی‌هویی—هرکدام راهی متفاوت در دستگاه قضایی پیش گرفتند.</desc>
+    <sub-title lang="fa">قسمت ۲۳</sub-title>
+    <episode-num system="onscreen">S01E23</episode-num>
+    <episode-num system="xmltv_ns">0.22.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Zhao Dongling</director>
+      <actor>Johnny Huang</actor>
+      <actor>Jiang Qiming</actor>
+      <actor>Jiang Peiyao</actor>
+      <actor>Karlina Zhang</actor>
+      <actor>Yan Peilun</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220051600 +0000" channel="China">
+    <title lang="fa">نظارت طولانی</title>
+    <title lang="en">The Long Watch</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/lYDwHYOR8PROQfSJGZ8LqvwUVcW.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/gRe5FZjMWw8xXzWk1hxWuNQckOg.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در پرونده‌ای از دوران هزارساله که بر روابط دو سوی تنگه اثر می‌گذارد، نبردی پنهان میان نیروهای خارجی و مأموران چینی جریان دارد. اواخر دهه ۹۰، چون‌شیاو تازه‌کار و مأمور برجسته ما چی با هم توطئه‌ها را خنثی می‌کنند، اما گذر زمان سرنوشت همه را دگرگون می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۲۰</sub-title>
+    <episode-num system="onscreen">S01E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Priest</director>
+      <actor>Wang Kai</actor>
+      <actor>Peng Yuchang</actor>
+      <actor>Ou Hao</actor>
+      <actor>Zhou Yiran</actor>
+      <actor>Zu Feng</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220054300 +0000" channel="China">
+    <title lang="fa">تجدید دیدار در گذر زمان</title>
+    <title lang="en">Reunion Across Time</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/paT5tPcLd1ukkgIi1HH3n4aoiyQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/fki1Ggb0eVtGCT9meuRvh1OpPNN.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از کشتار ۳۰۰ هزار نفر در حمله بای‌چی به یینگ، چو لی برای بازگرداندن زمان می‌جنگد اما کشته می‌شود. او و سونگ زی‌یوان ۴۹ روز به گذشته برمی‌گردند و برای جلوگیری از فاجعه و کشف پیوندشان در زندگی پیشین، ناچارند با هم متحد شوند.</desc>
+    <sub-title lang="fa">قسمت ۲۲</sub-title>
+    <episode-num system="onscreen">S01E22</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Mikael Salomon</director>
+      <actor>Xu Xiaonuo</actor>
+      <actor>Yu Xuanchen</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>10.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220071400 +0000" channel="China">
+    <title lang="fa">سرعت و عشق</title>
+    <title lang="en">Speed and Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] پس از طلاق والدینش، جیانگ مو دوباره با برادرخوانده‌اش جین چائو روبه‌رو می‌شود؛ جوانی سرد و زخم‌خورده که در تایلند زندگی خطرناکی دارد. با وجود فاصله و رنج‌ها، عشق و پایداری او آن‌ها را به سوی ترمیم، رستگاری و بازسازی پیوندشان می‌برد.</desc>
+    <sub-title lang="fa">قسمت ششم</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Yu Shuxin</actor>
+      <actor>He Yu</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220081100 +0000" channel="China">
+    <title lang="fa">ملاقات با شما</title>
+    <title lang="en">Meeting You</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/chIMbVzcXIBDdS47LB3UdGcBJFe.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/qN3talsm9HMF7fa7jT4qlbZNSpV.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] عشق غیرمنتظره‌ای میان نابغه‌ای گوشه‌گیر و دختری پرشور و اجتماعی شکل می‌گیرد و مرزهای ارتباط و رفاقت را به چالش می‌کشد.</desc>
+    <sub-title lang="fa">قسمت ۱۸</sub-title>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Zheng Yi</director>
+      <actor>Guo Junchen</actor>
+      <actor>Wan Peng</actor>
+      <actor>Jin Shikang</actor>
+      <actor>Li Ao</actor>
+      <actor>Lu Yongzhuo</actor>
+    </credits>
+    <date>2020</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.7/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220091500 +0000" channel="China">
+    <title lang="fa">عشق پنهان</title>
+    <title lang="en">The Hidden Love</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gpgB8by5EIl6n4yiZ5Yd58tGIjx.jpg" width="780" height="439"/>
+    <icon src="https://xcastapp.com/apps/data/clients/persiana/assets/posters/cid-319467.20261209-143502.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] سانگ ژی عاشق دوان جیا شو، پسری می شود که اغلب برای بازی در اتاق برادر بزرگترش به خانه او می آید. او هفت سال از او بزرگتر است. سانگ ژی در جوانی به دوان جیا ژو علاقه داشت، اما ارتباط آنها قطع شد...</desc>
+    <sub-title lang="fa">قسمت اول</sub-title>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>مو شیانگ تونگ شیو</director>
+      <actor>Zhai Yiying</actor>
+      <actor>Shen Haonan</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>8.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220101500 +0000" channel="China">
+    <title lang="fa">جنگجویان زاده‌ی باد</title>
+    <title lang="en">Wind-Born Warriors</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/sgC8hgeZl1ZEjn2xAXGyFC86U6N.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/hr12kzoC8d6gGnPHWcXSDu1xCK2.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] فرمانده تیپ شو لینگ‌جون مأمور اجرای طرح تحول نظامی می‌شود. با وجود دشواری‌ها، به فرمانده گردان گوو زیجیان اعتماد می‌کند؛ کسی که پس از یک حادثه تمرینی گذشته، خود را ثابت می‌کند. در یک رزمایش سرنوشت‌ساز، با تاکتیک‌های نوآورانه ورق را برمی‌گردانند.</desc>
+    <sub-title lang="fa">قسمت سوم</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Chai Jidan</director>
+      <actor>Ou Hao</actor>
+      <actor>Lyric Lan</actor>
+      <actor>Liu Yijun</actor>
+      <actor>Xu Honghao</actor>
+      <actor>Fu Chengpeng</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220111700 +0000" channel="China">
+    <title lang="fa">رویا</title>
+    <title lang="en">Dream</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/trLfT9JbejqH6eQYbDwzcIVYUFG.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/60VJNlmyDUtpZlv2cdAKlNrXu7T.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] سال‌ها پیش، شن لشویی زندگی کارگران کارخانه آبجوسازی شهر قدیم را ثبت کرده بود. حالا به لا‌سیتی برمی‌گردد، دوباره دوربینش را برمی‌دارد و لابه‌لای گذشته‌های فراموش‌شده می‌گردد. او با مرور سرنوشت آدم‌هایی که زمانی سوژه‌اش بودند، رازهای پنهان در دل زمان را آشکار می‌کند.</desc>
+    <sub-title lang="fa">قسمت ۱۸</sub-title>
+    <episode-num system="onscreen">S01E18</episode-num>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <actor>Liu Shishi</actor>
+      <actor>Hu Xianxu</actor>
+      <actor>Li Naiwen</actor>
+      <actor>Huang Xiaolei</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220121500 +0000" channel="China">
+    <title lang="fa">آفرینش عدالت</title>
+    <title lang="en">Forging Justice</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/elfvJ7Quc5ffx1SK59UFEa5dRkQ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/35VM9Weh0jzBOmNsRtHGTiUGAIC.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در سال‌های آغازین اصلاحات و گشایش چین، پنج فارغ‌التحصیل حقوق—چن یژونگ، یو گائویوان، لو زمینگ، شیا یینگ‌جی و ژانگ لی‌هویی—هرکدام راهی متفاوت در دستگاه قضایی پیش گرفتند.</desc>
+    <sub-title lang="fa">قسمت ۲۳</sub-title>
+    <episode-num system="onscreen">S01E23</episode-num>
+    <episode-num system="xmltv_ns">0.22.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Zhao Dongling</director>
+      <actor>Johnny Huang</actor>
+      <actor>Jiang Qiming</actor>
+      <actor>Jiang Peiyao</actor>
+      <actor>Karlina Zhang</actor>
+      <actor>Yan Peilun</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">چین</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261220141500 +0000" stop="20261220150000 +0000" channel="Podcast">
@@ -14640,6 +15604,385 @@ https://www.imdb.com/title/tt3816666/</desc>
       <value>7.5/10</value>
     </star-rating>
   </programme>
+  <programme start="20261220010000 +0000" stop="20261220013300 +0000" channel="korea">
+    <title lang="fa">مروارید سرخ</title>
+    <title lang="en">Pearl in Red</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
+    <sub-title lang="fa">ادل علیه دان‌هی</sub-title>
+    <episode-num system="onscreen">S01E74</episode-num>
+    <episode-num system="xmltv_ns">0.73.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Kim Seo-jung</director>
+      <actor>Park Jin-hee</actor>
+      <actor>Nam Sang-ji</actor>
+      <actor>Choi Jae-sung</actor>
+      <actor>Kim Hee-jung</actor>
+      <actor>Kim Kyung-bo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220053300 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۸</sub-title>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220070100 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت دهم</sub-title>
+    <episode-num system="onscreen">S01E10</episode-num>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080900 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۶</sub-title>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093300 +0000" channel="korea">
+    <title lang="fa">مروارید سرخ</title>
+    <title lang="en">Pearl in Red</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
+    <sub-title lang="fa">ادل علیه دان‌هی</sub-title>
+    <episode-num system="onscreen">S01E74</episode-num>
+    <episode-num system="xmltv_ns">0.73.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Kim Seo-jung</director>
+      <actor>Park Jin-hee</actor>
+      <actor>Nam Sang-ji</actor>
+      <actor>Choi Jae-sung</actor>
+      <actor>Kim Hee-jung</actor>
+      <actor>Kim Kyung-bo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220133300 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۹</sub-title>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150400 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220160500 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220173300 +0000" channel="korea">
+    <title lang="fa">مروارید سرخ</title>
+    <title lang="en">Pearl in Red</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/oQzp6JxTqjESsEkWsnmGYgvP5Ur.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/oX8k9Pzl8HSnoKuiwPawPIoNfyE.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] زنی که مرگش را باور کرده بودند با فرزندش بازمی‌گردد، و زنی دیگر برای انتقام جای خواهر دوقلویش را می‌گیرد. سال‌ها بعد، زنی شبیه دختر مقتول با کنار گذاشتن هویت خود برای انتقام پدرش قدم برمی‌دارد. وقتی هر دو هویت‌شان را فدای انتقام می‌کنند، سرنوشت‌شان چه خواهد شد؟</desc>
+    <sub-title lang="fa">نبرد برای آدل</sub-title>
+    <episode-num system="onscreen">S01E75</episode-num>
+    <episode-num system="xmltv_ns">0.74.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Kim Seo-jung</director>
+      <actor>Park Jin-hee</actor>
+      <actor>Nam Sang-ji</actor>
+      <actor>Choi Jae-sung</actor>
+      <actor>Kim Hee-jung</actor>
+      <actor>Kim Kyung-bo</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">جنایی</category>
+  </programme>
+  <programme start="20261220174500 +0000" stop="20261220183000 +0000" channel="korea">
+    <title lang="fa">مطمئنی؟</title>
+    <title lang="en">Are You Sure?!</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/vBHlhbpz7NG8uIocSyjSZpw55jH.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/5NZzvgSnCBBxdDRmYJHRfBXVs43.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] هر وقت جیمین و جونگ‌کوک کنار هم‌اند، آشوب و هیجان شروع می‌شود! تابستان ۲۰۲۳، پیش از اعزام به سربازی، راهی سفری فراموش‌نشدنی می‌شوند؛ ماجرایی پر از غافلگیری و اتفاقات پیش‌بینی‌نشده. آیا سالم به پایان می‌رسد؟</desc>
+    <sub-title lang="fa">یک روز افسانه‌ای زیر ماترهورن</sub-title>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <credits>
+      <actor>Jimin</actor>
+      <actor>Jung Kook</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>9.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220195100 +0000" channel="korea">
+    <title lang="fa">ازدواج مجدد ملکه</title>
+    <title lang="en">The Remarried Empress</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/7X0gLf54GzrCLb4rAdt4pC6Cla.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/3x6c9ybt0762idyzIifUZeTD5MZ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] امپراتریس ناویه در کنار امپراتور سوویشو بر امپراتوری شرقی فرمان می‌راند، اما وقتی سوویشو دل‌باختهٔ برده‌ای فراری می‌شود و طلاق می‌خواهد، ناویه فقط یک شرط می‌گذارد: اجازهٔ ازدواج دوباره با شاهزاده هاینری از پادشاهی غربی.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee</director>
+      <actor>Shin Min-a</actor>
+      <actor>Ju Ji-hoon</actor>
+      <actor>Lee Jong-suk</actor>
+      <actor>Lee Se-young</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">فانتزی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220213300 +0000" channel="korea">
+    <title lang="fa">میز نهایی</title>
+    <title lang="en">Final Table</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در «The Table: K-Chef 2026»، برترین سرآشپزهای کره برای کسب عنوان بهترین آشپز کشور روبه‌روی هم قرار می‌گیرند. کریس کی مرموز، سونگ‌ئیِ در آستانه نجات رستورانش، وو-جینِ کمال‌گرا و دیگر آشپزهای پرماجرا در نبردی داغ و احساسی می‌جنگند؛ رقابتی که به همدلی و آرامش با غذا ختم می‌شود.</desc>
+    <sub-title lang="fa">قسمت ۹</sub-title>
+    <episode-num system="onscreen">S01E09</episode-num>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Millmill, Seonok</director>
+      <actor>Ahn Hyo-seop</actor>
+      <actor>Hong Hwa-yeon</actor>
+      <actor>Chang Ryul</actor>
+      <actor>Eugene Jung</actor>
+      <actor>Jang Young-nam</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">فانتزی</category>
+    <star-rating system="IMDB">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220230400 +0000" channel="korea">
+    <title lang="fa">۱۰۰ روز فریب</title>
+    <title lang="en">100 Days of Deception</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/9MzfgchZ3soCrVO3uXqFOa6kwvw.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/8iHjqpbAX02sa8IvzEowb5yRSlr.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] در آرزوی آزادی، ماهرترین جیب‌بر گیونگ‌سونگ به دولت استعماری ژاپن نفوذ می‌کند تا اسرار را بدزدد، اما دل به پسرِ هدفش می‌بازد.</desc>
+    <sub-title lang="fa">قسمت یازدهم</sub-title>
+    <episode-num system="onscreen">S01E11</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Ryu Bo-ri, Yoo In-sik, Kim Yoon-jin</director>
+      <actor>Kim You-jung</actor>
+      <actor>Jinyoung</actor>
+      <actor>Kim Hyun-joo</actor>
+      <actor>Lee Mu-saeng</actor>
+      <actor>Jin Sun-kyu</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">درام</category>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">ماجراجویی</category>
+    <star-rating system="IMDB">
+      <value>8.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000500 +0000" channel="korea">
+    <title lang="fa"> جاده آبی </title>
+    <title lang="en">The Blue Road</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/u5nwBAiZq6MZEU3YxrpSmVGXIDJ.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/cVbilrgtgKi7gN74KK4voyV7iDR.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس] دو کارآگاه وقتی قتل‌های وحشیانه و پیام‌های رمزآلود در چند کشور ظاهر می‌شود، با هم متحد می‌شوند؛ اما حقیقت مرگبار خیلی نزدیک‌تر از آن چیزی است که فکر می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Han Jun-hee, Jo Yoo-jin</director>
+      <actor>Son Suk-ku</actor>
+      <actor>Eita Nagayama</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">جنایی</category>
+    <category lang="fa">رازآلود</category>
+    <star-rating system="IMDB">
+      <value>7.9/10</value>
+    </star-rating>
+  </programme>
   <programme start="20261220001500 +0000" stop="20261220003600 +0000" channel="medical">
     <title lang="fa">اسکرابز</title>
     <title lang="en">Scrubs</title>
@@ -15489,6 +16832,229 @@ https://www.imdb.com/title/tt3816666/</desc>
     <category lang="fa">جنایی</category>
     <star-rating system="IMDB">
       <value>7.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220014300 +0000" channel="reality">
+    <title lang="fa">حقوقِ آخرِ شب</title>
+    <title lang="en">Late Night Law</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/c0zbnGeRiTAnvIXeSkMfvNLKVpX.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] با افسران در سراسر آمریکا همراه شوید؛ در شیفت شب با خطرها و تصمیم‌هایی روبه‌رو می‌شوند که سرنوشت‌سازند.</desc>
+    <sub-title lang="fa">اگه می‌تونی منو بگیر</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Dallas Jenkins, Bear Grylls</director>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">مستند</category>
+    <category lang="fa">رئالیتی شو</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220024400 +0000" channel="reality">
+    <title lang="fa">احمق‌ترین‌های کشور</title>
+    <title lang="en">Nation's Dumbest</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/segDdCcMSuA9IJBlyCx8nYbJ0e4.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/oP47JcqMrab8gbRqWfDiMes1urS.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] یک مسابقهٔ سلبریتی متفاوت که همه‌چیز را برعکس می‌کند؛ اینجا برنده شدن مهم نیست، بلکه کسی که آخر می‌شود می‌بازد. جک وایت‌هال با طنز و هرج‌ومرج، شرکت‌کنندگان را به روزهای مدرسه برمی‌گرداند؛ از امتحان و کارنامه تا زنگ تفریح و جلسهٔ اولیا و مربیان.</desc>
+    <sub-title lang="fa">بهشت راک مونتانا</sub-title>
+    <episode-num system="onscreen">E4</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>جوی گریسفا</director>
+      <actor>Jack Whitehall</actor>
+      <actor>JoJo Siwa</actor>
+      <actor>Chase Hudson</actor>
+      <actor>Matt Leinart</actor>
+      <actor>Andrew Yang</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رازآلود</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>8.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220024500 +0000" stop="20261220035500 +0000" channel="reality">
+    <title lang="fa">عشق کور است: هلند</title>
+    <title lang="en">Love Is Blind: Netherlands</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/6zRBZpedwwbXmmPZbINZjVIyqBi.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] این آزمایش عاشقانه به هلند می‌رسد؛ جایی که چند مجرد هلندی پیش از دیدار حضوری، قرار می‌گذارند، عاشق می‌شوند و نامزد می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۲</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Park Jin-kyung, Moon Sang-don</director>
+      <actor>Nicolette van Dam</actor>
+      <actor>Bas Smit</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">هلند</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220055200 +0000" channel="reality">
+    <title lang="fa">نقشه شیطان</title>
+    <title lang="en">The Devil's Plan</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/ehG00PY1FMEpA9yHJMeT53qXGCI.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/jNY6UVgvKz03yrSgCflkF5NF25K.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] هفت روز حبس در انزوا؛ چند نابغه از گیمر و وکیل تا سلبریتی و استراتژیست در نبردی نفس‌گیر از منطق، استنتاج و جنگ روانی رقابت می‌کنند. با اتحادهای متغیر، رازهای پنهان و جایزه‌ای تا ۵۰۰ میلیون وون، فقط زیرک‌ترین نفر دوام می‌آورد.</desc>
+    <sub-title lang="fa">قسمت ۷</sub-title>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>Jeong Jong-yeon</director>
+      <actor>Kim Dong-jae</actor>
+      <actor>Ha Seok-jin</actor>
+      <actor>Jung Hyun-gyu</actor>
+      <actor>Shindong</actor>
+      <actor>Hong Jin-ho</actor>
+    </credits>
+    <date>2025</date>
+    <country lang="fa">کره جنوبی</country>
+    <category lang="fa">اکشن</category>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220064500 +0000" channel="reality">
+    <title lang="fa">بیشتر زنده بودن</title>
+    <title lang="en">Outlast</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/t20juC6GSxuGLQW8io6aM9PCXAc.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/xPvFth5XCdF7TfpPOFvMUXYOpsQ.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] در طبیعت وحشی و یخ‌زده آلاسکا، ۱۶ بقاگر برای بردن جایزه‌ای بزرگ رقابت می‌کنند؛ اما برای پیروزی باید از گرگ‌های تنها به یک تیم واقعی تبدیل شوند.</desc>
+    <sub-title lang="fa">ملاقات با دشمن</sub-title>
+    <episode-num system="onscreen">S02E07</episode-num>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+    <rating>
+      <value>+14</value>
+    </rating>
+    <credits>
+      <director>مت پکستون</director>
+    </credits>
+    <date>2024</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220083000 +0000" channel="reality">
+    <title lang="fa">مگادث: اجرای زنده «راست این پیس» </title>
+    <title lang="en">Megadeth: Rust in Peace Live</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/cUtF5ddlCBVyloMNwXSrRPpPG2h.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/aFUFLpwjgAhSoHJ6O0cEfbYAaMv.jpg" width="500" height="750"/>
+    <desc lang="fa">[زبان اصلی] در مارس ۲۰۱۰، مگادث برای جشن بیستمین سالگرد آلبوم کلاسیک Rust In Peace به تور رفت. این اجرا در شب پایانی تور و در هالیوود پالادیوم ضبط شد؛ جایی نزدیک به محل شکل‌گیری گروه. آن‌ها آلبوم را کامل، همراه با قطعات محبوبی مثل Holy Wars، Hangar 18، Trust و Symphony of Destruction اجرا کردند.</desc>
+    <rating>
+      <value>+17</value>
+    </rating>
+    <credits>
+      <director>Kerry Asmussen</director>
+      <actor>Dave Mustaine</actor>
+      <actor>David Ellefson</actor>
+      <actor>Chris Broderick</actor>
+      <actor>Shawn Drover</actor>
+    </credits>
+    <date>2010</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">مستند</category>
+    <category lang="fa">موزیکال</category>
+    <star-rating system="IMDB">
+      <value>6.5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220094300 +0000" channel="reality">
+    <title lang="fa">حقوقِ آخرِ شب</title>
+    <title lang="en">Late Night Law</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/nNZcmKcDtR3pexbFIc8jhqoAyHh.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/c0zbnGeRiTAnvIXeSkMfvNLKVpX.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] با افسران در سراسر آمریکا همراه شوید؛ در شیفت شب با خطرها و تصمیم‌هایی روبه‌رو می‌شوند که سرنوشت‌سازند.</desc>
+    <sub-title lang="fa">اگه می‌تونی منو بگیر</sub-title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <rating>
+      <value>+15</value>
+    </rating>
+    <credits>
+      <director>Dallas Jenkins, Bear Grylls</director>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">ماجراجویی</category>
+    <category lang="fa">مستند</category>
+    <category lang="fa">رئالیتی شو</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220104400 +0000" channel="reality">
+    <title lang="fa">احمق‌ترین‌های کشور</title>
+    <title lang="en">Nation's Dumbest</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/segDdCcMSuA9IJBlyCx8nYbJ0e4.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/oP47JcqMrab8gbRqWfDiMes1urS.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] یک مسابقهٔ سلبریتی متفاوت که همه‌چیز را برعکس می‌کند؛ اینجا برنده شدن مهم نیست، بلکه کسی که آخر می‌شود می‌بازد. جک وایت‌هال با طنز و هرج‌ومرج، شرکت‌کنندگان را به روزهای مدرسه برمی‌گرداند؛ از امتحان و کارنامه تا زنگ تفریح و جلسهٔ اولیا و مربیان.</desc>
+    <sub-title lang="fa">بهشت راک مونتانا</sub-title>
+    <episode-num system="onscreen">E4</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <credits>
+      <director>جوی گریسفا</director>
+      <actor>Jack Whitehall</actor>
+      <actor>JoJo Siwa</actor>
+      <actor>Chase Hudson</actor>
+      <actor>Matt Leinart</actor>
+      <actor>Andrew Yang</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">آمریکا</country>
+    <category lang="fa">رازآلود</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>8.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220104500 +0000" stop="20261220115500 +0000" channel="reality">
+    <title lang="fa">عشق کور است: هلند</title>
+    <title lang="en">Love Is Blind: Netherlands</title>
+    <icon src="https://image.tmdb.org/t/p/w1280/dpqXlE4UN9KGG7vYvAISYQpD27B.jpg" width="780" height="439"/>
+    <icon src="https://image.tmdb.org/t/p/w300/6zRBZpedwwbXmmPZbINZjVIyqBi.jpg" width="500" height="750"/>
+    <desc lang="fa">[زیرنویس اختصاصی] این آزمایش عاشقانه به هلند می‌رسد؛ جایی که چند مجرد هلندی پیش از دیدار حضوری، قرار می‌گذارند، عاشق می‌شوند و نامزد می‌کنند.</desc>
+    <sub-title lang="fa">قسمت ۲</sub-title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <rating>
+      <value>+13</value>
+    </rating>
+    <credits>
+      <director>Park Jin-kyung, Moon Sang-don</director>
+      <actor>Nicolette van Dam</actor>
+      <actor>Bas Smit</actor>
+    </credits>
+    <date>2026</date>
+    <country lang="fa">هلند</country>
+    <category lang="fa">کمدی</category>
+    <category lang="fa">رئالیتی شو</category>
+    <star-rating system="IMDB">
+      <value>7.5/10</value>
     </star-rating>
   </programme>
   <programme start="20261220001500 +0000" stop="20261220011500 +0000" channel="series">
