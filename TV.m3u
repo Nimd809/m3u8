@@ -91,13 +91,13 @@ https://voyhls.persiana.live/hls/stream.m3u8
 https://scihls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="fight",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="trannvel",Persiana Sport 1
+#EXTINF:-1,Persiana Sport 1
 https://live.persianasports.net/hls/psports1.m3u8
-#EXTINF:-1 tvg-id="Voyvvvage",Persiana Sport 2
+#EXTINF:-1,Persiana Sport 2
 https://live.persianasports.net/hls/psports2.m3u8
-#EXTINF:-1 tvg-id="dvvocs",Persiana Sport 3
+#EXTINF:-1,Persiana Sport 3
 https://live.persianasports.net/hls/psports3.m3u8
-#EXTINF:-1 tvg-id="fivvvght",Persiana Sport 4
+#EXTINF:-1,Persiana Sport 4
 https://live.persianasports.net/hls/psports4.m3u8
 #EXTINF:-1,Gem TV
 https://cp12.adabmedia.com/hls/live4/stream.m3u8
