@@ -191,3 +191,6 @@ https://dathls.wns.live/hls/stream.m3u8
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1,Royal TV
 https://arvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1,Aljazeera TV
+https://live-hls-web-aja.getaj.net/AJA/06.m3u8
+
